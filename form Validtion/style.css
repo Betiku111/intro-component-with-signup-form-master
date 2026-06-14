@@ -1,0 +1,140 @@
+/* FONT (local fallback) */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: hsl(0, 100%, 74%);
+  background-image: url(bg-intro-desktop.png); /* if you have image */
+  background-size: cover;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* MAIN CONTAINER */
+.container {
+  width: 90%;
+  max-width: 1100px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  color: white;
+}
+
+/* LEFT SIDE */
+.text-area h1 {
+  font-size: 2.8rem;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.text-area p {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* RIGHT SIDE */
+.form-area {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.trial-box {
+  background: hsl(248, 32%, 49%);
+  padding: 15px;
+  text-align: center;
+  border-radius: 8px;
+  box-shadow: 0 6px rgba(0,0,0,0.2);
+}
+
+/* FORM */
+form {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 8px rgba(0,0,0,0.25);
+}
+
+.input-group {
+  margin-bottom: 15px;
+  position: relative;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-weight: bold;
+}
+
+input:focus {
+  outline: none;
+  border-color: hsl(248, 32%, 49%);
+}
+
+/* ERROR */
+.error {
+  color: hsl(0, 100%, 74%);
+  font-size: 12px;
+  display: block;
+  text-align: right;
+  margin-top: 5px;
+}
+
+.input-error input {
+  border: 2px solid hsl(0, 100%, 74%);
+   background-color: white;
+  background-image: url('icon-error.svg');
+  background-position: 100%, 50px; 
+  background-repeat: no-repeat;
+
+}
+
+/* BUTTON */
+button {
+  width: 100%;
+  padding: 15px;
+  background: hsl(154, 59%, 51%);
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 4px hsl(154, 59%, 41%);
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+/* TERMS */
+.terms {
+  margin-top: 15px;
+  font-size: 12px;
+  text-align: center;
+  color: hsl(246, 25%, 77%);
+}
+
+.terms span {
+  color: hsl(0, 100%, 74%);
+  font-weight: bold;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .text-area h1 {
+    font-size: 2rem;
+  }
+}
